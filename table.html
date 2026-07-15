@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ตารางยอดเข้าชมและลิงก์เพลงลูกทุ่ง</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, 'Mitr', 'Kanit';
+            background-color: #3e1b13;
+            color: #f5ebe6;
+            margin: 0;
+            padding: 0;
+            background-image: linear-gradient(rgba(62, 27, 19, 0.85), rgba(62, 27, 19, 0.85)), 
+                              url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        header {
+            background-color: #702619;
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom: 5px solid #d4a373;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #f1c232;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: #f5ebe6;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 1.1em;
+            padding: 5px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+            background-color: #8c3220;
+        }
+
+        nav a:hover {
+            background-color: #d4a373;
+            color: #3e1b13;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: rgba(62, 27, 19, 0.9);
+            border-radius: 15px;
+            border: 2px solid #8c3220;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+
+        h2 {
+            color: #f1c232;
+            border-bottom: 2px solid #8c3220;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        /* จัดการแสดงผลตาราง */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background-color: #4e241b;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: center;
+            border-bottom: 1px solid #702619;
+        }
+
+        th {
+            background-color: #8c3220;
+            color: #f1c232;
+            font-size: 1.1em;
+            font-weight: bold;
+        }
+
+        tr:hover {
+            background-color: #5c2c22;
+        }
+
+        /* ตกแต่งรูปภาพในตาราง */
+        .song-img {
+            width: 100px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 5px;
+            border: 2px solid #d4a373;
+        }
+
+        /* ตกแต่งปุ่มลิงก์ YouTube */
+        .yt-btn {
+            display: inline-block;
+            background-color: #e63946;
+            color: #fff;
+            padding: 8px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 0.9em;
+            transition: 0.3s;
+        }
+
+        .yt-btn:hover {
+            background-color: #ff0000;
+            transform: scale(1.05);
+            box-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+            background-color: #2b110b;
+            color: #8c736d;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>มนต์รักเพลงลูกทุ่งไทย</h1>
+        <nav>
+            <a href="index.html">หน้าแรก (ประวัติ)</a>
+            <a href="table.html" style="background-color: #d4a373; color: #3e1b13;">ตารางเพลง & ลิงก์</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>ตารางข้อมูลสถิติและคลิปวิดีโอเพลงฮิต</h2>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>ลำดับ</th>
+                    <th>ภาพประกอบเพลง</th>
+                    <th>ชื่อเพลง - ศิลปิน</th>
+                    <th>ยอดผู้เข้าชมโดยประมาณ</th>
+                    <th>ลิงก์ฟังเพลงบน YouTube</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td><img src="mon.jpg" alt="มนต์รักลูกทุ่ง" class="song-img"></td>
+                    <td>มนต์รักลูกทุ่ง - ไพรวัลย์ ลูกเพชร</td>
+                    <td>25,000,000 ครั้ง</td>
+                    <td><a href="https://www.youtube.com/watch?v=D-h5_672rts" target="_blank" class="yt-btn">▶ ฟังเพลง</a></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td><img src="images.jpg" alt="ยาใจคนจน" class="song-img"></td>
+                    <td>ยาใจคนจน - ไมค์ ภิรมย์พร</td>
+                    <td>85,000,000 ครั้ง</td>
+                    <td><a href="https://www.youtube.com/watch?v=F_fsh45b_i8" target="_blank" class="yt-btn">▶ ฟังเพลง</a></td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td><img src="images (1).jpg" alt="ขอใจเธอแลกเบอร์โทร" class="song-img"></td>
+                    <td>ขอใจเธอแลกเบอร์โทร - หญิงลี ศรีจุมพล</td>
+                    <td>240,000,000 ครั้ง</td>
+                    <td><a href="https://www.youtube.com/watch?v=cH17M9Y98vE" target="_blank" class="yt-btn">▶ ฟังเพลง</a></td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td><img src="download.jpg" alt="สั่งนาง" class="song-img"></td>
+                    <td>สั่งนาง - มนต์สิทธิ์ คำสร้อย</td>
+                    <td>35,000,000 ครั้ง</td>
+                    <td><a href="https://www.youtube.com/watch?v=LqUeXor9_f0" target="_blank" class="yt-btn">▶ ฟังเพลง</a></td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td><img src="download (1).jpg" alt="สมศรี 1992" class="song-img"></td>
+                    <td>สมศรี 1992 - ยิ่งยง ยอดบัวงาม</td>
+                    <td>15,000,000 ครั้ง</td>
+                    <td><a href="https://www.youtube.com/watch?v=ZcMlyE_3i2c" target="_blank" class="yt-btn">▶ ฟังเพลง</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <footer>
+        <p>© 2026 อนุรักษ์สืบสานตำนานเพลงลูกทุ่งไทย</p>
+    </footer>
+
+</body>
+</html>
